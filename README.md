@@ -1,7 +1,15 @@
-# skillstopia
+# Skillstopia (planned)
 
-Skillstopia - free, ad-supported skills library. Bilingual EN/AR learning paths, server-graded assessments, verifiable free certificates. Vite + React + Hono Worker backend with D1.
+A planned bilingual (EN/AR) skills library with learning paths, server-graded assessments
+and free certificates.
 
----
+> **Status: planned, not implemented.** This repository contains a README only. No code
+> has been written yet. The description is kept here so the idea is not lost.
 
-Built by [Egytronic](https://egytronic.pages.dev/) — Youssef Khamis Ibrahim
+## Intended stack
+
+Vite + React front end, Hono worker backend, D1 database.
+
+## License
+
+MIT.
