@@ -1,0 +1,133 @@
+{
+  "skills": [
+    {
+      "id": "git-basics",
+      "title": { "en": "Git basics", "ar": "أساسيات Git" },
+      "summary": {
+        "en": "Branches, commits and how to undo a mistake without losing work.",
+        "ar": "الفروع والكوميتات وإزاي ترجّع غلطة من غير ما تضيّع شغلك."
+      },
+      "level": "beginner",
+      "minutes": 45
+    },
+    {
+      "id": "reading-a-balance-sheet",
+      "title": { "en": "Reading a balance sheet", "ar": "قراءة الميزانية العمومية" },
+      "summary": {
+        "en": "Assets, liabilities and equity, and what the numbers say about a business.",
+        "ar": "الأصول والالتزامات وحقوق الملكية، والأرقام بتقول إيه عن البيزنس."
+      },
+      "level": "beginner",
+      "minutes": 60
+    },
+    {
+      "id": "customer-support-basics",
+      "title": { "en": "Customer support basics", "ar": "أساسيات خدمة العملاء" },
+      "summary": {
+        "en": "Turning an angry message into a solved problem, in Arabic and English.",
+        "ar": "إزاي تحوّل رسالة غضبان لحل فعلي، بالعربي والإنجليزي."
+      },
+      "level": "beginner",
+      "minutes": 30
+    }
+  ],
+  "paths": [
+    {
+      "id": "small-business-starter",
+      "title": { "en": "Small-business starter", "ar": "بداية مشروع صغير" },
+      "summary": {
+        "en": "The three skills that keep a small business organised from day one.",
+        "ar": "التلات مهارات اللي بتنظّم مشروع صغير من أول يوم."
+      },
+      "skillIds": ["reading-a-balance-sheet", "customer-support-basics", "git-basics"]
+    }
+  ],
+  "assessments": [
+    {
+      "id": "git-basics-quiz",
+      "skillId": "git-basics",
+      "title": { "en": "Git basics check", "ar": "اختبار أساسيات Git" },
+      "passScore": 67,
+      "questions": [
+        {
+          "id": "q1",
+          "type": "single",
+          "prompt": {
+            "en": "Which command creates a new branch and switches to it?",
+            "ar": "أي أمر بيعمل فرع جديد ويروح له؟"
+          },
+          "options": [
+            { "en": "git branch new", "ar": "git branch new" },
+            { "en": "git switch -c new", "ar": "git switch -c new" },
+            { "en": "git merge new", "ar": "git merge new" }
+          ],
+          "correct": 1
+        },
+        {
+          "id": "q2",
+          "type": "multi",
+          "prompt": {
+            "en": "Which of these discard uncommitted changes? (choose all that apply)",
+            "ar": "أي من دول بيلغي التعديلات غير الملتزم بها؟ (اختار كل اللي ينطبق)"
+          },
+          "options": [
+            { "en": "git restore .", "ar": "git restore ." },
+            { "en": "git checkout -- .", "ar": "git checkout -- ." },
+            { "en": "git log --oneline", "ar": "git log --oneline" }
+          ],
+          "correct": [0, 1]
+        },
+        {
+          "id": "q3",
+          "type": "single",
+          "prompt": {
+            "en": "What does a commit hash identify?",
+            "ar": "هاش الكوميت بيعرّف إيه؟"
+          },
+          "options": [
+            { "en": "A single snapshot of the project", "ar": "نسخة واحدة من المشروع" },
+            { "en": "The remote server", "ar": "السيرفر البعيد" },
+            { "en": "The user's password", "ar": "باسورد المستخدم" }
+          ],
+          "correct": 0
+        }
+      ]
+    },
+    {
+      "id": "balance-sheet-quiz",
+      "skillId": "reading-a-balance-sheet",
+      "title": { "en": "Balance sheet check", "ar": "اختبار الميزانية" },
+      "passScore": 60,
+      "questions": [
+        {
+          "id": "q1",
+          "type": "single",
+          "prompt": {
+            "en": "The accounting equation is:",
+            "ar": "المعادلة المحاسبية هي:"
+          },
+          "options": [
+            { "en": "Assets = Liabilities + Equity", "ar": "الأصول = الالتزامات + حقوق الملكية" },
+            { "en": "Equity = Assets + Liabilities", "ar": "حقوق الملكية = الأصول + الالتزامات" },
+            { "en": "Assets = Revenue - Costs", "ar": "الأصول = الإيراد - التكاليف" }
+          ],
+          "correct": 0
+        },
+        {
+          "id": "q2",
+          "type": "multi",
+          "prompt": {
+            "en": "Which of these are current assets? (choose all that apply)",
+            "ar": "أي من دول أصول متداولة؟ (اختار كل اللي ينطبق)"
+          },
+          "options": [
+            { "en": "Cash", "ar": "النقدية" },
+            { "en": "Inventory", "ar": "المخزون" },
+            { "en": "A ten-year building loan", "ar": "قرض مبنى لعشر سنين" }
+          ],
+          "correct": [0, 1]
+        }
+      ]
+    }
+  ]
+}

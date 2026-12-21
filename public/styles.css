@@ -1,0 +1,56 @@
+:root {
+  --ink: #1b1a17;
+  --paper: #faf7f2;
+  --accent: #c2410c;
+  --line: #e2d9cc;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0 auto;
+  max-width: 56rem;
+  padding: 2rem 1.25rem 4rem;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: system-ui, "Segoe UI", Tahoma, sans-serif;
+  line-height: 1.6;
+}
+html[dir="rtl"] body { font-family: "Segoe UI", Tahoma, system-ui, sans-serif; }
+header { display: flex; align-items: center; justify-content: space-between; gap: 1rem; }
+h1 { font-size: 1.75rem; margin: 0; }
+h2 { font-size: 1.1rem; margin: 2rem 0 0.75rem; }
+.tagline { color: #6b6259; margin-top: 0.25rem; }
+button {
+  font: inherit;
+  border: 1px solid var(--ink);
+  background: var(--ink);
+  color: var(--paper);
+  padding: 0.45rem 0.9rem;
+  border-radius: 999px;
+  cursor: pointer;
+}
+button.ghost { background: transparent; color: var(--ink); }
+.cards { list-style: none; padding: 0; display: grid; gap: 0.75rem; grid-template-columns: repeat(auto-fill, minmax(16rem, 1fr)); }
+.cards li {
+  border: 1px solid var(--line);
+  border-radius: 0.75rem;
+  padding: 0.9rem 1rem;
+  background: #fff;
+}
+.cards h3 { margin: 0 0 0.25rem; font-size: 1rem; }
+.cards p { margin: 0 0 0.6rem; color: #6b6259; font-size: 0.92rem; }
+.meta { font-size: 0.8rem; color: #8a7f74; }
+.question { border-top: 1px solid var(--line); padding-top: 0.9rem; margin-top: 0.9rem; }
+.question p { font-weight: 600; margin: 0 0 0.5rem; }
+label.option { display: block; margin: 0.2rem 0; }
+.row { display: flex; gap: 0.5rem; }
+input { font: inherit; padding: 0.45rem 0.7rem; border: 1px solid var(--line); border-radius: 0.5rem; flex: 1; }
+.certificate {
+  border: 2px solid var(--accent);
+  border-radius: 0.75rem;
+  padding: 1rem 1.25rem;
+  margin-top: 1rem;
+  background: #fff;
+}
+.certificate code { font-size: 1.15rem; letter-spacing: 0.15em; }
+.fail { color: #9a3412; }
+.pass { color: #15803d; }

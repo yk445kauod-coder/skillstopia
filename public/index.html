@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Skillstopia</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <header>
+      <h1 id="title">Skillstopia</h1>
+      <button id="lang" type="button">العربية</button>
+    </header>
+    <p id="tagline" class="tagline"></p>
+
+    <main>
+      <section>
+        <h2 id="skills-heading">Skills</h2>
+        <ul id="skills" class="cards"></ul>
+      </section>
+
+      <section>
+        <h2 id="paths-heading">Learning paths</h2>
+        <ul id="paths" class="cards"></ul>
+      </section>
+
+      <section>
+        <h2 id="assessments-heading">Assessments</h2>
+        <ul id="assessments" class="cards"></ul>
+      </section>
+
+      <section id="quiz" hidden>
+        <h2 id="quiz-title"></h2>
+        <form id="quiz-form"></form>
+      </section>
+
+      <section>
+        <h2 id="verify-heading">Verify a certificate</h2>
+        <form id="verify-form" class="row">
+          <input id="verify-input" placeholder="Enter a certificate code" autocomplete="off" />
+          <button type="submit">Check</button>
+        </form>
+        <p id="verify-result" role="status"></p>
+      </section>
+    </main>
+
+    <script type="module" src="/app.js"></script>
+  </body>
+</html>
