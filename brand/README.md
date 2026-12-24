@@ -23,7 +23,7 @@ it is the identity layer.
 
 ## Mark
 
-Layered cards: a path is a stack of skills you complete in order.
+Bespoke construction, drawn for this project only: Three cards fanned into a path, the last one checked: progress you can see.
 
 ## Rules
 
