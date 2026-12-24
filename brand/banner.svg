@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 640" width="1280" height="640" role="img" aria-label="Skillstopia - skills, paths and graded exams">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b0f14"/>
+      <stop offset="1" stop-color="#151c26"/>
+    </linearGradient>
+  </defs>
+  <rect width="1280" height="640" fill="url(#bg)"/>
+  <g opacity="0.13" stroke="#ec4899" stroke-width="1">
+    <path d="M0 160 H1280 M0 320 H1280 M0 480 H1280"/>
+    <path d="M320 0 V640 M640 0 V640 M960 0 V640"/>
+  </g>
+  <g transform="translate(88 128) scale(2.5)">
+    <g fill="none" stroke="#ec4899" stroke-width="10" stroke-linejoin="round">
+      <rect x="24" y="52" width="80" height="52" rx="10"/>
+      <path d="M34 38 L94 38" stroke-linecap="round"/>
+      <path d="M44 24 L84 24" stroke-linecap="round" opacity="0.6"/>
+    </g>
+    <circle cx="92" cy="80" r="7" fill="#f9a8d4"/>
+  </g>
+  <text x="432" y="300" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="92" font-weight="700" letter-spacing="-2" fill="#f8fafc">Skillstopia</text>
+  <text x="436" y="356" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="26" fill="#ec4899">skills, paths and graded exams</text>
+  <text x="436" y="408" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="24" fill="#94a3b8">Bilingual skills library with assessments.</text>
+  <text x="436" y="442" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="24" fill="#94a3b8">Grading happens on the server.</text>
+  <rect x="364" y="470" width="127.0" height="38" rx="19" fill="none" stroke="#ec4899" stroke-opacity="0.45"/>
+  <text x="380" y="495" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="17" fill="#ec4899">JavaScript</text>
+  <rect x="505.0" y="470" width="53.5" height="38" rx="19" fill="none" stroke="#ec4899" stroke-opacity="0.45"/>
+  <text x="521.0" y="495" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="17" fill="#ec4899">MIT</text>
+  <rect x="572.5" y="470" width="116.5" height="38" rx="19" fill="none" stroke="#ec4899" stroke-opacity="0.45"/>
+  <text x="588.5" y="495" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="17" fill="#ec4899">bilingual</text>
+  <text x="88" y="588" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="18" fill="#64748b">github.com/yk445kauod-coder/skillstopia</text>
+</svg>

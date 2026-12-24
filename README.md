@@ -1,5 +1,7 @@
 # Skillstopia
 
+<p align="center"><img src="brand/banner.svg" alt="Skillstopia - skills, paths and graded exams" width="100%"></p>
+
 A bilingual (English / Arabic) skills library: browse skills, follow a learning path,
 take an assessment that is **graded on the server**, and get a **free certificate** with a
 public verification code.

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128" role="img" aria-label="Skillstopia">
+  <rect width="128" height="128" rx="26" fill="#0b0f14"/>
+  <g fill="none" stroke="#ec4899" stroke-width="10" stroke-linejoin="round">
+      <rect x="24" y="52" width="80" height="52" rx="10"/>
+      <path d="M34 38 L94 38" stroke-linecap="round"/>
+      <path d="M44 24 L84 24" stroke-linecap="round" opacity="0.6"/>
+    </g>
+    <circle cx="92" cy="80" r="7" fill="#f9a8d4"/>
+</svg>
